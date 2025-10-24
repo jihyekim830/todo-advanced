@@ -1,0 +1,9 @@
+@import '@styles/components/layout.css';
+@import '@styles/components/input.css';
+@import '@styles/components/button.css';
+
+@layer components {
+  .list-item-checked {
+    @apply text-cyan-500 line-through;
+  }
+}

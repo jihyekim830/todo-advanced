@@ -1,0 +1,9 @@
+@layer base {
+  body {
+    @apply text-cyan-950;
+
+    &::selection {
+      @apply text-cyan-50;
+    }
+  }
+}

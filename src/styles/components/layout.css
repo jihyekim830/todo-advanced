@@ -1,0 +1,9 @@
+@layer components {
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  .app-bar {
+    @apply flex h-12 items-center justify-center bg-cyan-600 text-cyan-50;
+  }
+}

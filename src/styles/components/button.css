@@ -1,0 +1,21 @@
+@layer components {
+  .button {
+    @apply rounded-md border-2 border-transparent capitalize;
+
+    &:hover {
+      @apply border-white outline-none;
+    }
+  }
+
+  .filter-btn {
+    @apply mr-2 px-2 py-1 text-sm text-cyan-50;
+  }
+
+  .filter-btn-active {
+    @apply border-white;
+  }
+
+  .list-item-btn {
+    @apply ml-2 p-1;
+  }
+}

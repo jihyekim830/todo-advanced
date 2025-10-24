@@ -1,0 +1,31 @@
+@layer base {
+  * {
+    @apply focus-within:outline-cyan-500;
+  }
+
+  html {
+    scrollbar-width: none;
+  }
+
+  body {
+    @apply bg-cyan-50 accent-cyan-800;
+
+    &::selection {
+      @apply bg-cyan-600;
+    }
+  }
+
+  #root {
+    @apply flex min-h-screen flex-col;
+  }
+
+  button,
+  p,
+  span {
+    @apply select-none;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+}
